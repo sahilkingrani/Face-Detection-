@@ -8,7 +8,7 @@ This project is an upgraded real-time computer vision application. It replaces t
 * **Gender Classification:** Real-time gender prediction displayed above the bounding box.
 * **Optimized Performance:** Processes cropped Regions of Interest (ROI) for faster inference.
 
----
+--
 
 ## 📸 How it Works
 1. **Frame Capture:** The app accesses the webcam using OpenCV.
